@@ -412,6 +412,13 @@ watch the board. Undo the change afterwards.
   Without the last line, the interval is 60 seconds, and you may think it does
   not work.
 
+.. admonition:: MCUXpresso for VS Code (optional)
+   :class: seealso
+
+   To do this exercise with MCUXpresso for VS Code, including the Serial
+   Monitor and RTOS-aware debugging, see
+   :doc:`Exercise 4 with MCUXpresso for VS Code <../mcuxpresso/exercise_04_threads>`.
+
 .. admonition:: Zephyr |zephyr_version| reference
    :class: seealso
 

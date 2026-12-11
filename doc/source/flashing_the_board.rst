@@ -4,6 +4,11 @@ Flashing your Zephyr application
 This page describes the steps required for flashing your Zephyr application
 on the **FRDM-MCXA156** board.
 
+.. tip::
+
+   Prefer to build, flash and debug from VS Code? See
+   :doc:`Build, flash and debug with MCUXpresso for VS Code <mcuxpresso/build_flash_debug>`.
+
 Prerequistes
 ------------
 

@@ -33,7 +33,10 @@ exercise:
 A PC running Linux or Windows, an FRDM-MCXA156 board and a USB-C cable. The
 :doc:`infrastructure guide <infrastructure/index>` walks you through the
 software setup. Complete the setup before the exercises start, so you can
-spend the workshop time on Zephyr itself.
+spend the workshop time on Zephyr itself. You also need
+`VS Code <https://code.visualstudio.com/>`__ (or another editor). If you
+prefer a graphical flow with debugging, you can add the optional
+:doc:`MCUXpresso for VS Code <mcuxpresso/index>` extension.
 
 **How is it organized?**
 Each exercise builds on the previous one, but every page is self-contained.
@@ -47,6 +50,7 @@ Check out the following resources to help you get started:
 
 - ✅ :doc:`Infrastructure getting started <infrastructure/index>`
 - ✅ :doc:`Flashing your Zephyr application <flashing_the_board>`
+- :doc:`Using MCUXpresso for VS Code (optional) <mcuxpresso/index>`
 
 Exercises
 ---------
@@ -92,3 +96,4 @@ New to C or to embedded software? Keep these two pages open while you work:
 
    exercises/c_primer
    exercises/glossary
+   mcuxpresso/index

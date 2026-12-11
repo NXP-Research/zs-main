@@ -48,6 +48,10 @@ copybutton_selector = "div:not(.no-copybutton) > div.highlight > pre"
 zephyr_version = '4.4.2'
 zephyr_docs = f'https://docs.zephyrproject.org/{zephyr_version}'
 
+# MCUXpresso for VS Code documentation. The workshop follows the latest
+# release of the extension. Change it only here.
+mcux_docs = 'https://mcuxpresso.nxp.com/mcux-vscode/latest'
+
 # Roles for links to the Zephyr documentation, always used with a title:
 #   :zdoc:`Threads <kernel/services/threads/index>`   a documentation page
 #   :zapi:`GPIO API <gpio__interface>`                a Doxygen API group
@@ -65,6 +69,9 @@ extlinks = {
 	'zpage': (zephyr_docs + '/%s', None),
 	'zapi': (zephyr_docs + '/doxygen/html/group__%s.html', None),
 	'zkconfig': (zephyr_docs + '/kconfig.html#%s', '%s'),
+	# MCUXpresso for VS Code page, always used with a title:
+	#   :mcux:`Flash <Flash>`   links to Flash.html
+	'mcux': (mcux_docs + '/%s.html', None),
 }
 
 templates_path = ['_templates']
