@@ -121,6 +121,11 @@ Installation
 With this, LinkServer should be ready to be used! You can now proceed to the
 next step which is :doc:`flashing your Zephyr application <../flashing_the_board>`.
 
+.. tip::
+
+   Optional: to build, flash and debug from VS Code, see
+   :doc:`MCUXpresso for VS Code setup <../mcuxpresso/installation>`.
+
 .. [#] https://www.nxp.com/design/design-center/software/development-software/mcuxpresso-software-and-tools-/linkserver-for-microcontrollers:LINKSERVER
 
 .. _landing page: https://www.nxp.com/design/design-center/software/development-software/mcuxpresso-software-and-tools-/linkserver-for-microcontrollers:LINKSERVER

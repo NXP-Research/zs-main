@@ -19,6 +19,12 @@ below [#]_ and follow the provided setup steps.
    * - Windows
      - See :ref:`here <windows-setup>`
 
+.. tip::
+
+   After the setup for your operating system, you can optionally install
+   :doc:`MCUXpresso for VS Code <../mcuxpresso/installation>` to build, flash
+   and debug from VS Code.
+
 
 .. toctree::
    :hidden:

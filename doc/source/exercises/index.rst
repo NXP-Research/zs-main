@@ -171,6 +171,12 @@ for example with ``code build/zephyr/.config`` in VS Code:
    ``button`` to ``button/solution``. Without it, ``west build`` refuses to
    reuse a build directory that belongs to another application.
 
+.. tip::
+
+   Using MCUXpresso for VS Code? The
+   :doc:`exercise companion <../mcuxpresso/exercise_companion>` shows how these
+   commands map to the extension.
+
 Useful documentation
 --------------------
 
